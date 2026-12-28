@@ -26,7 +26,7 @@ Just a guy working on stuff. Certified tinkerer, chronic overthinker. Gamer firs
 </details>
 <details>
 <summary><b>MDM / Endpoint</b></summary>
-<img src="badges/stack/jamf.svg" alt="Jamf"> <img src="badges/stack/airwatch.svg" alt="AirWatch"> <img src="badges/stack/intune.svg" alt="Intune">
+<img src="badges/stack/jamf-v2.svg" alt="Jamf"> <img src="badges/stack/airwatch-v2.svg" alt="AirWatch"> <img src="badges/stack/intune-v2.svg" alt="Intune">
 </details>
 <details>
 <summary><b>Stats</b></summary>
@@ -50,3 +50,4 @@ Just a guy working on stuff. Certified tinkerer, chronic overthinker. Gamer firs
 <sub>Brand logos: [Devicon](https://devicon.dev/) (MIT), [Simple Icons](https://simpleicons.org/) (CC0), [pixelarticons](https://github.com/halfmage/pixelarticons) (MIT). Header font: Fusion Pixel 12px (OFL).</sub>
 
 <!-- DRAFT — not published. Persona-safe: no private repos, no real-identity PII, no dates or personal details. -->
+

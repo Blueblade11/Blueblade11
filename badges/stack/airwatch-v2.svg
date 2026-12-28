@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="28" viewBox="0 0 91 28" role="img" aria-label="AirWatch">
+<title>AirWatch</title>
+<rect x="0.5" y="0.5" width="90" height="27" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+<g transform="translate(8,6.5) scale(0.6250)" fill="#24292f"><path d="M4 2h16v2H4zM2 4h2v10H2zm18 0h2v10h-2zM4 14h2v2H4zm2 2h2v2H6zm4 4h4v2h-4zm10-6h-2v2h2zm-2 2h-2v2h2zm-2 2h-2v2h2zm-6 0H8v2h2z"/></g>
+<text x="29" y="18.4" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#24292f">AirWatch</text>
+</svg>
