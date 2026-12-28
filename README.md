@@ -22,7 +22,11 @@ Just a guy working on stuff. Certified tinkerer, chronic overthinker. Gamer firs
 </details>
 <details>
 <summary><b>Infra</b></summary>
-<img src="badges/stack/windows.svg" alt="Windows"> <img src="badges/stack/linux.svg" alt="Linux"> <img src="badges/stack/aws.svg" alt="AWS"> <img src="badges/stack/azure.svg" alt="Azure"> <img src="badges/stack/active-directory.svg" alt="Active Directory"> <img src="badges/stack/exchange.svg" alt="Exchange"> <img src="badges/stack/windows-server.svg" alt="Windows Server"> <img src="badges/stack/m365.svg" alt="M365"> <img src="badges/stack/git.svg" alt="Git">
+<img src="badges/stack/windows.svg" alt="Windows"> <img src="badges/stack/macos.svg" alt="macOS"> <img src="badges/stack/linux.svg" alt="Linux"> <img src="badges/stack/aws.svg" alt="AWS"> <img src="badges/stack/azure.svg" alt="Azure"> <img src="badges/stack/active-directory.svg" alt="Active Directory"> <img src="badges/stack/exchange.svg" alt="Exchange"> <img src="badges/stack/windows-server.svg" alt="Windows Server"> <img src="badges/stack/m365.svg" alt="M365"> <img src="badges/stack/git.svg" alt="Git">
+</details>
+<details>
+<summary><b>MDM / Endpoint</b></summary>
+<img src="badges/stack/jamf.svg" alt="Jamf"> <img src="badges/stack/airwatch.svg" alt="AirWatch"> <img src="badges/stack/intune.svg" alt="Intune">
 </details>
 <details>
 <summary><b>Stats</b></summary>
