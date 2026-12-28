@@ -39,9 +39,9 @@ Just a guy working on stuff. Always been a tinkerer. Gamer first, with a backgro
 
 ## Public projects
 
-|                                                                                                |                                                                                       |
-| :--------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------ |
-| [![oc-factory-whip](proj-oc-factory-whip.png)](https://github.com/Blueblade11/oc-factory-whip) | [![repo-sidebar](proj-repo-sidebar.png)](https://github.com/Blueblade11/repo-sidebar) |
+[![oc-factory-whip](proj-oc-factory-whip.png)](https://github.com/Blueblade11/oc-factory-whip)
+
+[![repo-sidebar](proj-repo-sidebar.png)](https://github.com/Blueblade11/repo-sidebar)
 
 ---
 
