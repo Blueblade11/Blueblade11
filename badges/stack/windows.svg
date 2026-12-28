@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="28" viewBox="0 0 90 28" role="img" aria-label="Windows">
+<title>Windows</title>
+<rect x="0.5" y="0.5" width="89" height="27" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+<g transform="translate(8,6.5) scale(0.1172)" fill="#24292f"><path d="M67.328 67.331h60.669V128H67.328zm-67.325 0h60.669V128H.003zM67.328 0h60.669v60.669H67.328zM.003 0h60.669v60.669H.003z"/></g>
+<text x="29" y="18.4" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#24292f">Windows</text>
+</svg>
