@@ -4,7 +4,7 @@
 
 ## Blu
 
-Just a guy working on stuff. Always been a tinkerer. Gamer first, with a background in IT. Nice to meet you~ 🤝
+Just a guy working on stuff. Certified tinkerer, chronic overthinker. Gamer first, with a background in IT. Nice to meet you~ 🤝
 
 ### Links
 
