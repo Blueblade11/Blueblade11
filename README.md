@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.png" alt="Blu — blue water vortex" width="100%" />
+  <img src="header-v2.png" alt="Blu — blue water vortex" width="100%" />
 </p>
 
 ## Blu
@@ -39,9 +39,9 @@ Just a guy working on stuff. Always been a tinkerer. Gamer first, with a backgro
 
 ## Public projects
 
-[![oc-factory-whip](proj-oc-factory-whip.png)](https://github.com/Blueblade11/oc-factory-whip)
+[![oc-factory-whip](proj-oc-factory-whip-v2.png)](https://github.com/Blueblade11/oc-factory-whip)
 
-[![repo-sidebar](proj-repo-sidebar.png)](https://github.com/Blueblade11/repo-sidebar)
+[![repo-sidebar](proj-repo-sidebar-v2.png)](https://github.com/Blueblade11/repo-sidebar)
 
 ---
 
