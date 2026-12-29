@@ -8,7 +8,7 @@ Just a guy working on stuff. Certified tinkerer, chronic overthinker. Gamer firs
 
 ---
 
-### Tech stack
+### Skills
 
 <details>
 <summary><b>Languages</b></summary>
