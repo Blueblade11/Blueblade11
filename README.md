@@ -4,8 +4,6 @@
 
 Just a guy working on stuff. Certified tinkerer, chronic overthinker. Gamer first, with a background in tech support. Nice to meet you~ 🤝
 
-### Links
-
 [![Twitter](badges/twitter.svg)](https://twitter.com/884253_Blu) [![Twitch](badges/twitch.svg)](https://twitch.tv/blueblade11) [![YouTube](badges/youtube.svg)](https://www.youtube.com/@Blueblade11) [![Facebook](badges/facebook.svg)](https://www.facebook.com/884253Blu)
 
 ---
